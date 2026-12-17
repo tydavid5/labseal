@@ -1,0 +1,12 @@
+target/
+.stellar/
+*.toml.orig
+.env
+.env.*
+*.key
+*.secret
+secret*
+keys/
+node_modules/
+.DS_Store
+.vercel/

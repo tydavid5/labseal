@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Labseal logo">
+  <title>Labseal</title>
+  <rect width="120" height="120" rx="18" fill="#06110d"/>
+  <path d="M94 36 A44 44 0 1 0 94 84" fill="none" stroke="#f0b64a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="44" y="27" width="34" height="10" fill="#f0b64a"/>
+  <path d="M51 37 h18 v41 h17 v13 H51 Z" fill="#f2f0e4"/>
+  <rect x="56" y="60" width="8" height="18" fill="#46d99a"/>
+</svg>

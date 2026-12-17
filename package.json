@@ -1,0 +1,15 @@
+{
+  "name": "labseal",
+  "version": "1.0.0",
+  "description": "Labseal pays a lab per fresh, sample-bound result on Stellar. Duplicate results are refused on-chain.",
+  "scripts": {
+    "test": "cargo test",
+    "serve": "python3 -m http.server 8000 --directory app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

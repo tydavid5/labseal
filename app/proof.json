@@ -1,0 +1,229 @@
+{
+  "contract_id": "CDL5A5PDCLUZ25CGEA5INUCK7EILI4Y26R2BYXETLTGL6AMKC4RWJ7UT",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "sponsor": "GAWGWLJP4GFYXK6U3DNINVRL2KMDKZRCPIIIFQEKMDPNTR4CWK2U6GND",
+  "lab": "GCZHJEQYYTDAEE7LZPF53WMNBY5CHRFV3FKDZZLACKINGOMAP6ZKZIDL",
+  "wrong_lab": "GAU5U62IVRZI4UYCETO2TH3MZSQUH7K3VGN7QV2VEFP2WQS6FUVBBIUF",
+  "network": "testnet",
+  "recorded": {
+    "batch1_escrow_stroops": 125000000,
+    "paid": 5,
+    "receipts": 7,
+    "successes": 18,
+    "refusals": 13
+  },
+  "transactions": [
+    {
+      "label": "Upload Labseal WASM",
+      "hash": "521cde509fb9e94dd003bd598a87d3c11b32bb367a3a6f8ab2108afef4716513",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Deploy Labseal contract, native XLM escrow asset fixed",
+      "hash": "d54006596fc4418516eceb58cd6dd3a9732aecbe9834869c6175f0ce6e14df67",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Sponsor escrows 12.5 XLM for 5 committed samples, batch 1",
+      "hash": "cc1a37b5695dde38c689fe947d51a81b6fb4c87af8dfb3b45ef9e12d699f5994",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, sample 1",
+      "hash": "4e5101854c606642cd53752193afb9bd3608bd1c40525416810bb99ebe1f11d2",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, sample 2",
+      "hash": "aeb6ab4717674e2a2f1b769d79c6a955884f86dd66be9d15617fed0fbb6dbefd",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, sample 3",
+      "hash": "1e546d7faab84856875cd5e7b301ffbf2a36389529fd08363791f11ed30a68d9",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, sample 4",
+      "hash": "32d3457081e31e37b8e7a553120e21a276060f4e06ca0100f68ec6a05f39e2ae",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Fresh result sealed and paid 2.5 XLM, sample 1",
+      "hash": "e147d91b1b74eb0f60accb5cd13688e07859ac8c6aa40066d813023582eb0078",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Fresh result sealed and paid 2.5 XLM, sample 2",
+      "hash": "5d51e0f3c2d63f9bf424deddf8425c6eaac8bcea077a19336f3c484d428d5d39",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Fresh result sealed and paid 2.5 XLM, sample 3",
+      "hash": "fc9bd6d90bc345a59e205c4506d48b0a9b66326df27649567a0a4565da0085b3",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Sponsor escrows 2 XLM for 2 samples, batch 2, short deadline",
+      "hash": "483c8b605a8e66e2a0fb366204de4971e6f44dc4d26d1688a105d2ff3187e19b",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, batch 2 sample 1",
+      "hash": "31a3fdb95b48be050df3cd570126990a4ae59a067c5b1d8a9bff5263f55c36ed",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, batch 2 sample 2",
+      "hash": "ba8dd492748f24f55fc65495d36f72197640f19034ccddf37e1ff61eefdde05e",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Fresh result sealed and paid 1 XLM, batch 2 sample 1",
+      "hash": "26ccc31174b5766064d68ca88a8d74d9f4e2af019c2ded3bbd9ed34a5268365b",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Sponsor refunds unreleased 1 XLM remainder, batch 2",
+      "hash": "0b0c42365bc648daf325e3473242eac33a55c112cc8bd4d58beb367efda21e83",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Sponsor escrows 1 XLM for 1 sample, batch 3",
+      "hash": "554bc8c51023fd9ca8a4f1063e76ffb5fdee3081aece5fefbafe257e11c4c3f7",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Assigned lab anchors receipt, batch 3 sample 1",
+      "hash": "97b7e3e3695034506186d6a284d1175dfdd64dbad8d9924af690809874cfccfe",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Fresh result sealed and paid 1 XLM, batch 3 sample 1",
+      "hash": "fe5c4eefb2d1073f5e8b71b49c1c65d41bb3209855e5001ed276d826348a4b24",
+      "result": "success",
+      "expect": "success"
+    },
+    {
+      "label": "Cheat: same result resold against sample 4",
+      "hash": "86b7796514ff6a8ae978c6124e6ea40e2ce7d80205d448a38e339b4a87b03b07",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 15,
+      "error_name": "DuplicateResult"
+    },
+    {
+      "label": "Cheat: result before any receipt, sample 5",
+      "hash": "55d8252279ec3674193b2547cded3c458b98b402582314608b633e5c9cd257d3",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 13,
+      "error_name": "UnreceivedSample"
+    },
+    {
+      "label": "Cheat: wrong lab anchors receipt, sample 5",
+      "hash": "01f5cacec56cddf891618520c257261beb754de7036672b4463dbd04f8d39814",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 9,
+      "error_name": "WrongLab"
+    },
+    {
+      "label": "Cheat: wrong lab submits result, sample 4",
+      "hash": "ff64071f5c421d6cd3582f51e69a252bde1ee7988e2ef0c9dfcfdedc52855a0d",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 9,
+      "error_name": "WrongLab"
+    },
+    {
+      "label": "Cheat: second receipt for sample 4",
+      "hash": "8aef3f4a27a2d5ddc356d5a6c1ae88bf120f9a3302df9424c557e44a4975a79c",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 12,
+      "error_name": "AlreadyReceived"
+    },
+    {
+      "label": "Cheat: double payment for sample 1 with a fresh hash",
+      "hash": "983a3be420118bf41518d78a214b5b454f7947d20b8e8f9f4e008a021fa0ce6e",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 14,
+      "error_name": "AlreadyPaid"
+    },
+    {
+      "label": "Cheat: invented sixth sample, over the committed cap",
+      "hash": "b0f0cdbed2a227eba70bf6ce0cee796d6b28edbf7aa62e5461af41548d365947",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 8,
+      "error_name": "SampleNotFound"
+    },
+    {
+      "label": "Cheat: sponsor refunds batch 1 before the deadline",
+      "hash": "fc6bcc9abf44c83332878152af9cd5970c4e8facf50e457723f0097a9cce3dad",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 17,
+      "error_name": "EarlyRefund"
+    },
+    {
+      "label": "Cheat: lab tries to refund batch 1 to itself",
+      "hash": "720dd64001f4484fa2d88882ea2ff99cb7ce63c8c8317ee1bac4e1020bcb08e9",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 10,
+      "error_name": "WrongSponsor"
+    },
+    {
+      "label": "Cheat: batch 3 result resold in batch 1, sample 4",
+      "hash": "e30bddc4fa124a235e4c334b2ad0bc3d8135f1a5da3c5e2aeffb6a9db2399ad7",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 15,
+      "error_name": "DuplicateResult"
+    },
+    {
+      "label": "Cheat: late result after batch 2 deadline, sample 2",
+      "hash": "22b800b443d290926981c296fca6ff15cd4bbd8f3cecf24458405f1ae3a2aaf6",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 11,
+      "error_name": "BatchExpired"
+    },
+    {
+      "label": "Cheat: second refund of batch 2",
+      "hash": "8279464bc5eb0589a9bf39492276c63a3ba045d6c23e91fde59d3fe0a9456734",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 18,
+      "error_name": "NothingToRefund"
+    },
+    {
+      "label": "Cheat: batch needing 20,000 XLM the sponsor does not hold",
+      "hash": "470c6db5aa1967e4523d1567c4d9776c6f659c97763618e2ce98b1c369b31f8f",
+      "result": "refused",
+      "expect": "refused",
+      "error_code": 10,
+      "error_name": "InsufficientBalance (native XLM token contract)"
+    }
+  ]
+}

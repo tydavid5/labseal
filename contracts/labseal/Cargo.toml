@@ -1,0 +1,15 @@
+[package]
+name = "labseal"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Labseal pays a lab per fresh, sample-bound result on Stellar. Duplicate results are refused on-chain."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }

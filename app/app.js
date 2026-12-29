@@ -37,7 +37,7 @@ function showRecordedStats(badgeText) {
   badge.textContent = badgeText;
   badge.classList.remove("live");
   el("live-note").textContent =
-    "Showing recorded testnet proof numbers. Each one links to a real transaction below.";
+    "Showing the recorded testnet proof numbers. Each one links to a real transaction below.";
 }
 
 function renderProofRows() {
@@ -53,7 +53,7 @@ function renderProofRows() {
   el("proof-lede").textContent =
     proof.transactions.length + " real Stellar testnet transactions: " +
     proof.recorded.successes + " succeeded, " + proof.recorded.refusals +
-    " cheat or invalid attempts were refused on-chain, fee paid, state unchanged.";
+    " cheat or invalid attempts were refused on-chain. The fee was paid and nothing changed.";
 }
 
 async function readLiveStats() {
@@ -89,7 +89,7 @@ async function readLiveStats() {
   badge.textContent = "Live from testnet";
   badge.classList.add("live");
   el("live-note").textContent =
-    "Escrow, sealed and receipt counts were just read from the deployed contract on Stellar testnet. Refusals are counted from the refused transactions below, because a refused call changes no state to read back.";
+    "The escrow, sealed result and arrival counts were just read from the live contract on Stellar testnet. Refusals are counted from the refused transactions below, because a refused call leaves nothing new to read back.";
 }
 
 // Simulated cheat demo. Mirrors the contract rules in the browser.
@@ -109,7 +109,7 @@ function demoReset() {
   demo.duplicateRefused = false;
   hideRefusalStamp();
   renderDemo();
-  logDemo("dim", "Demo reset. Anchor a receipt to start.");
+  logDemo("dim", "Demo reset. Record a sample arrival to start.");
 }
 function setJourney(id, cls, stampText) {
   const step = el(id);
@@ -129,7 +129,7 @@ function renderDemo() {
   el("demo-balance").textContent = demo.balance.toFixed(1) + " XLM";
   el("demo-samples").innerHTML = demo.samples.map(function (s) {
     const label = s.state === "paid" ? "Sealed and paid"
-      : s.state === "received" ? "Receipt anchored" : "Committed, awaiting receipt";
+      : s.state === "received" ? "Arrival recorded" : "On the list, awaiting arrival";
     return "<div class=\"sample\"><h4>Sample 0" + s.n + "</h4>" +
       "<div class=\"hash mono\">sample hash 0" + s.n + "a1...c" + s.n + "</div>" +
       (s.result ? "<div class=\"hash mono\">result hash " + s.result + "</div>" : "") +
@@ -161,17 +161,17 @@ function logDemo(kind, text) {
 }
 function demoReceipt() {
   const s = demo.samples.find(function (x) { return x.state === "registered"; });
-  if (!s) { logDemo("dim", "Every sample already has a receipt. A second receipt for the same sample is refused on-chain."); return; }
+  if (!s) { logDemo("dim", "Every sample already has an arrival record. Recording the same sample twice is refused on-chain."); return; }
   s.state = "received";
   renderDemo();
-  logDemo("ok", "Receipt anchored for sample " + s.n + ". Only the assigned lab could do that.");
+  logDemo("ok", "Arrival recorded for sample " + s.n + ". Only the lab chosen for the job could do that.");
 }
 function demoResult() {
   const s = demo.samples.find(function (x) { return x.state === "received"; });
   if (!s) {
     const waiting = demo.samples.some(function (x) { return x.state === "registered"; });
     logDemo("no", waiting
-      ? "Refused. No receipt anchored yet, so no result can be paid. Receipt before result."
+      ? "Refused. No arrival has been recorded yet, so no result can be paid. Arrival first, result second."
       : "All samples are sealed and paid. A second payment for any of them is refused.");
     return;
   }
@@ -180,7 +180,7 @@ function demoResult() {
   demo.usedResults.add(s.result);
   demo.balance += demo.price;
   renderDemo();
-  logDemo("ok", "Fresh result for sample " + s.n + " sealed. Contract released 2.5 XLM to the lab.");
+  logDemo("ok", "Fresh result for sample " + s.n + " sealed. Labseal paid the lab 2.5 XLM.");
 }
 function demoDuplicate() {
   const paid = demo.samples.find(function (x) { return x.state === "paid"; });
@@ -190,10 +190,10 @@ function demoDuplicate() {
   setJourney("journey-duplicate", "refused", "Refused");
   logDemo("no", "Refused. Result hash " + paid.result + " was already paid" +
     (target ? " and cannot be sold again against sample " + target.n : "") +
-    ". Duplicate results are refused globally, across every batch.");
+    ". The same result can never be paid for again, in any batch.");
 }
 function demoWrongLab() {
-  logDemo("no", "Refused. Only the lab named at batch creation can anchor receipts or submit results. Wrong lab, no payment.");
+  logDemo("no", "Refused. Only the lab chosen when the batch was created can record arrivals or send results. Wrong lab, no payment.");
 }
 
 el("btn-receipt").addEventListener("click", demoReceipt);

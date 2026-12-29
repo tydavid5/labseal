@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Labseal, paid only for a fresh result</title>
-<meta name="description" content="A research sponsor pays a lab for samples and results, but cannot prove which sample produced which result, or stop the same result being sold twice. Labseal seals that gap on Stellar.">
+<title>Labseal, pays only for a fresh result</title>
+<meta name="description" content="A sponsor pays a lab to test samples and send back results, but cannot be sure which sample each result came from. Labseal stops the same result being paid for twice, on Stellar.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <style>
   *{box-sizing:border-box}
@@ -190,7 +190,7 @@
   @media(max-width:640px){
     .wrap{padding:0 14px 52px}
     .topbar-in{padding:9px 14px}
-    h1{font-size:34px}
+    h1{font-size:31px}
     .problem{font-size:15px}
     .specimen{grid-template-columns:92px 1fr;gap:12px}
     .browser-body{padding:13px}
@@ -213,12 +213,12 @@
 <body>
 <div class="topbar">
   <div class="topbar-in">
-    <img src="logo.svg" alt="Labseal logo, a geometric vial forming an L inside a seal arc" width="34" height="34">
+    <img src="logo.svg" alt="Labseal logo, a lab flask with a gold seal stamp" width="34" height="34">
     <div>
       <div class="wordmark">Lab<span>seal</span></div>
-      <div class="tag">Paid only for a fresh result</div>
+      <div class="tag">Pays only for a fresh result</div>
     </div>
-    <nav aria-label="Judge path">
+    <nav aria-label="Page sections">
       <a href="#start">Start here</a>
       <a href="#cheat">Cheat test</a>
       <a href="#proof">Proof</a>
@@ -231,15 +231,15 @@
 <div class="wrap">
   <section class="hero" aria-label="Labseal">
     <div>
-      <p class="kicker">Specimen chain, sealed on Stellar</p>
-      <h1>Same result.<br>Never <span class="hl">sold twice</span>.</h1>
-      <p class="problem">A research sponsor pays a lab for samples and results, but cannot prove which sample produced which result, or stop the same result being sold twice.</p>
-      <p class="product">Labseal escrows XLM in a <b>Soroban contract</b> for a committed set of samples. Payment releases <b>per fresh result only</b>, bound to an anchored receipt. A duplicate is refused on-chain.</p>
+      <p class="kicker">Sample to result, sealed on Stellar</p>
+      <h1>The same lab result.<br>Never gets <span class="hl">sold twice</span>.</h1>
+      <p class="problem">A sponsor pays a lab to test samples and send back results. But they cannot be sure which sample each result came from, and nothing stops the lab selling the same result to someone else too.</p>
+      <p class="product">Labseal holds the sponsor's XLM in a <b>Soroban contract</b> until a fresh result comes in for a sample on the list. Then it pays the lab. If that result was already paid for, it says no.</p>
       <div class="cta">
         <a class="btn" href="#cheat">Try the cheat test</a>
         <a class="btn ghost" href="#proof">See 31 transactions</a>
       </div>
-      <p class="notthis">Not a lab data platform. Not a payment app. One guardrail: no fresh result, no payment.</p>
+      <p class="notthis">This is not a lab data platform or a payment app. It has one simple rule: no fresh result, no payment.</p>
     </div>
     <figure>
       <div class="browser" aria-label="Labseal specimen frame">
@@ -269,19 +269,19 @@
               </g>
             </svg>
             <div class="spec-rows">
-              <div class="spec-row"><span class="callout">Anchored</span>
+              <div class="spec-row"><span class="callout">Recorded</span>
                 <div class="k">Sample receipt hash</div><div class="v mono">s01a...c1, named lab</div></div>
               <div class="spec-row"><span class="callout">Fresh</span>
                 <div class="k">Result hash</div><div class="v mono">r1f2...9d, never paid</div></div>
               <div class="spec-row"><span class="callout amber">One payment</span>
-                <div class="k">Escrow release</div><div class="v">2.5 XLM to the lab, same transaction</div></div>
+                <div class="k">Escrow release</div><div class="v">2.5 XLM to the lab, in the same step</div></div>
             </div>
           </div>
-          <div class="policy"><b>Policy strip</b><br>
-            Amount fixed at batch creation. Only the named lab can receipt or submit. Duplicate result hash refused globally, across every batch. No patient or sample data on-chain, only hashes.</div>
+          <div class="policy"><b>The rule</b><br>
+            The amount is set when the batch is created. Only the lab chosen for the job can record a sample or send a result. The same result can never be paid for again, in any batch. No patient or sample data goes on-chain, only hashes.</div>
         </div>
       </div>
-      <figcaption><b>Figure 1, the whole product in one frame.</b> Look at the three callouts: receipt anchored, result fresh, one payment. Everything below proves those three words.</figcaption>
+      <figcaption><b>Figure 1, the whole idea in one frame.</b> The sample arrival is recorded, the result is fresh, and the lab gets paid once. Everything below shows those three steps working.</figcaption>
     </figure>
   </section>
 
@@ -298,7 +298,7 @@
         <div class="stat"><div class="num amber" id="stat-refusals">-</div><div class="lbl">Cheats refused on-chain</div></div>
       </div>
       <div class="ledger-foot">
-        <p id="live-note">Reading the deployed contract on Stellar testnet. If the network read fails, recorded proof numbers show instead and say so.</p>
+        <p id="live-note">Reading the live contract on Stellar testnet. If that read fails, the recorded proof numbers show instead, and the page says so.</p>
         <p class="contract-line mono">Contract <span id="contract-id">loading</span><br>
         <a id="contract-link" href="#" target="_blank" rel="noopener">Open contract on Stellar Expert</a></p>
       </div>
@@ -306,32 +306,32 @@
   </section>
 
   <section class="chapter" id="start" aria-label="Start here">
-    <div class="chapter-head"><span class="chapter-num">01</span><h2>Start here, judge path</h2></div>
-    <p class="lede">No wallet, no signup, about two minutes. The cheat attempt is in the main path, not an appendix, because the refusal is the product.</p>
+    <div class="chapter-head"><span class="chapter-num">01</span><h2>Start here</h2></div>
+    <p class="lede">No wallet and no signup. It takes about two minutes, and trying to cheat is part of it, because watching Labseal say no is the point.</p>
     <table class="start-table">
-      <tr><td class="n">1</td><td><b>Anchor a sample receipt</b><small>Only the assigned lab can do this. No receipt, no result, no payment.</small></td>
+      <tr><td class="n">1</td><td><b>Record that a sample arrived</b><small>Only the lab chosen for the job can do this. No arrival record, no result, no payment.</small></td>
         <td class="state"><span class="state-tag go">Start here</span></td></tr>
-      <tr><td class="n">2</td><td><b>Submit a fresh result</b><small>Hash bound to that sample. Escrow releases 2.5 XLM in the same transaction.</small></td>
+      <tr><td class="n">2</td><td><b>Send a fresh result</b><small>The result is tied to that sample, and 2.5 XLM is paid to the lab in the same step.</small></td>
         <td class="state"><span class="state-tag">Next</span></td></tr>
-      <tr><td class="n">3</td><td><b>Try to resell the same result</b><small>Same hash, any batch. The contract refuses and the balance does not move.</small></td>
+      <tr><td class="n">3</td><td><b>Try to sell the same result again</b><small>Same result, any batch. Labseal refuses, and no money moves.</small></td>
         <td class="state"><span class="state-tag">Cheat test</span></td></tr>
-      <tr><td class="n">4</td><td><b>Open the proof ledger</b><small>31 real testnet transactions, 18 succeeded, 13 refused on-chain, each linked.</small></td>
+      <tr><td class="n">4</td><td><b>Check the proof</b><small>31 real testnet transactions, 18 succeeded and 13 were refused on-chain. Each one is linked.</small></td>
         <td class="state"><span class="state-tag">Verify</span></td></tr>
     </table>
   </section>
 
   <section class="chapter" aria-label="Specimen journey">
-    <div class="chapter-head"><span class="chapter-num">02</span><h2>The specimen journey</h2></div>
-    <p class="lede">Escrow holds the money. The vial moves through four stamps, and the fourth stamp is where double selling dies. Run the cheat test and watch the stamps change.</p>
+    <div class="chapter-head"><span class="chapter-num">02</span><h2>How a sample moves through Labseal</h2></div>
+    <p class="lede">The money waits in escrow while the sample moves through four steps. The fourth step is where selling the same result twice gets stopped. Run the cheat test and watch the stamps change.</p>
     <div class="journey" id="journey">
       <div class="jstep" id="journey-received"><div class="jn">STEP 01</div><h3>Sample received</h3>
-        <p>Only the assigned lab can anchor the receipt hash.</p><span class="jstamp">Awaiting</span></div>
+        <p>Only the lab chosen for the job can record that it arrived.</p><span class="jstamp">Awaiting</span></div>
       <div class="jstep" id="journey-sealed"><div class="jn">STEP 02</div><h3>Result sealed</h3>
-        <p>Result hash bound to that sample, globally fresh.</p><span class="jstamp">Awaiting</span></div>
+        <p>The result is tied to that sample and has never been paid for before.</p><span class="jstamp">Awaiting</span></div>
       <div class="jstep" id="journey-paid"><div class="jn">STEP 03</div><h3>Payment released</h3>
-        <p>Escrow pays the lab in the same transaction.</p><span class="jstamp">Awaiting</span></div>
+        <p>The escrow pays the lab in the same step.</p><span class="jstamp">Awaiting</span></div>
       <div class="jstep" id="journey-duplicate"><div class="jn">STEP 04</div><h3>Duplicate refused</h3>
-        <p>Same hash again, any batch, contract refuses.</p><span class="jstamp">Try it</span></div>
+        <p>The same result again, in any batch, gets refused.</p><span class="jstamp">Try it</span></div>
     </div>
   </section>
 
@@ -339,13 +339,13 @@
     <div class="chapter-head"><span class="chapter-num">03</span><h2>Cheat test</h2></div>
     <div class="demo-head">
       <span class="badge">Simulated demo</span>
-      <span class="note">This panel runs in your browser and mirrors the contract rules, labelled honestly. The real refusals, with fees paid on testnet, are in the proof ledger below.</span>
+      <span class="note">This demo runs in your browser and follows the same rules as the contract. The real refusals, with fees paid on testnet, are in the proof below.</span>
     </div>
     <div class="panel">
-      <p class="balance">Batch: 3 samples, 2.5 XLM per fresh result, 7.5 XLM escrowed. Lab balance: <b id="demo-balance">0 XLM</b></p>
+      <p class="balance">Batch: 3 samples, 2.5 XLM for each fresh result, 7.5 XLM held in escrow. Lab balance: <b id="demo-balance">0 XLM</b></p>
       <div class="samples" id="demo-samples"></div>
       <div class="demo-actions">
-        <button class="btn" id="btn-receipt" type="button">Anchor next receipt</button>
+        <button class="btn" id="btn-receipt" type="button">Record next arrival</button>
         <button class="btn" id="btn-result" type="button">Submit fresh result</button>
         <button class="btn ghost" id="btn-duplicate" type="button">Cheat: resell result 1</button>
         <button class="btn ghost" id="btn-wronglab" type="button">Cheat: wrong lab</button>
@@ -353,7 +353,7 @@
       </div>
       <div class="logwrap">
         <div class="refusal-stamp" id="refusal-stamp">Refused</div>
-        <div class="log" id="demo-log" aria-live="polite"><p class="dim">Anchor a receipt to start. Try the cheat buttons at any point, the rules refuse them.</p></div>
+        <div class="log" id="demo-log" aria-live="polite"><p class="dim">Record a sample arrival to start. Try the cheat buttons at any point. Labseal will refuse them.</p></div>
       </div>
     </div>
     <figure style="margin-top:16px">
@@ -362,24 +362,24 @@
           <span class="pair-stamp">Sealed</span>
           <div class="k">Before, fresh result</div>
           <h3>Result hash r1f2...9d, first sale</h3>
-          <p>Receipt anchored first, hash globally fresh, bound to sample 01.</p>
+          <p>The arrival was recorded first, the result had never been paid for, and it was tied to sample 01.</p>
           <div class="amount">+2.5 XLM released</div>
         </div>
         <div class="pair-card refused">
           <span class="pair-stamp">Refused</span>
           <div class="k">After, same result again</div>
           <h3>Result hash r1f2...9d, second sale</h3>
-          <p>Same hash against another sample or another batch. DuplicateResult, code 15.</p>
+          <p>The same result sent for another sample or another batch. The contract calls this DuplicateResult, code 15.</p>
           <div class="amount">0 XLM, state unchanged</div>
         </div>
       </div>
-      <figcaption><b>Figure 2, before and after.</b> Same hash in both frames. Left frame pays, right frame refuses. That pair is the whole guardrail.</figcaption>
+      <figcaption><b>Figure 2, before and after.</b> Same hash in both frames. Left frame pays, right frame refuses. That pair is the whole protection.</figcaption>
     </figure>
   </section>
 
   <section class="chapter" id="proof" aria-label="Testnet proof">
     <div class="chapter-head"><span class="chapter-num">04</span><h2>Proof, not claims</h2></div>
-    <p class="lede" id="proof-lede">Every row is a real Stellar testnet transaction. Refusals are transactions the contract rejected on-chain, fee paid, state unchanged.</p>
+    <p class="lede" id="proof-lede">Every row is a real Stellar testnet transaction. A refusal means the contract rejected it on-chain, the fee was paid, and nothing changed.</p>
     <div class="tablewrap">
       <table class="proof-table">
         <thead><tr><th>What happened</th><th>Result</th><th>Tx hash</th></tr></thead>
@@ -389,31 +389,31 @@
   </section>
 
   <section class="chapter" id="architecture" aria-label="Architecture">
-    <div class="chapter-head"><span class="chapter-num">05</span><h2>Architecture, sponsor by job</h2></div>
-    <p class="lede">Remove Soroban and the product breaks: no escrow hold, no enforced fresh result rule, no public refusal record. Stellar is not a badge here, it is the guardrail.</p>
+    <div class="chapter-head"><span class="chapter-num">05</span><h2>How it works</h2></div>
+    <p class="lede">Take Soroban away and Labseal stops working. There would be no escrow, no way to enforce the fresh result rule, and no public record of refusals. Stellar is not decoration here. It is what makes the rule stick.</p>
     <figure>
       <div class="arch-flow">
-        <div class="arch-box"><div class="n">01 / SPONSOR</div><h3>Commit and escrow</h3>
-          <p>Names one lab, commits exact sample hashes, escrows price times count in XLM.</p></div>
-        <div class="arch-box"><div class="n">02 / LAB</div><h3>Anchor receipt</h3>
-          <p>Sample arrives, assigned lab anchors receipt hash. Invented samples cannot enter.</p></div>
-        <div class="arch-box"><div class="n">03 / LAB</div><h3>Submit result hash</h3>
-          <p>Result bound to that sample. Data stays off-chain, hash goes on-chain.</p></div>
-        <div class="arch-box sponsor"><div class="n">04 / SOROBAN</div><h3>Check freshness</h3>
-          <p>Global registry: hash paid before, refuse. Wrong lab or no receipt, refuse.</p></div>
-        <div class="arch-box"><div class="n">05 / STELLAR</div><h3>Release or refuse</h3>
-          <p>Fresh result settles XLM to the lab. Duplicate settles nothing, publicly.</p></div>
+        <div class="arch-box"><div class="n">01 / SPONSOR</div><h3>Choose the lab and fund the batch</h3>
+          <p>The sponsor names one lab, lists the exact samples, and puts the money in escrow.</p></div>
+        <div class="arch-box"><div class="n">02 / LAB</div><h3>Record the arrival</h3>
+          <p>When a sample arrives, the chosen lab records it. Made up samples cannot get in.</p></div>
+        <div class="arch-box"><div class="n">03 / LAB</div><h3>Send the result</h3>
+          <p>The result is tied to that sample. The data stays off-chain. Only its hash goes on-chain.</p></div>
+        <div class="arch-box sponsor"><div class="n">04 / SOROBAN</div><h3>Check it is fresh</h3>
+          <p>If this result was paid for before, refuse it. Wrong lab or no arrival record, refuse it too.</p></div>
+        <div class="arch-box"><div class="n">05 / STELLAR</div><h3>Pay or refuse</h3>
+          <p>A fresh result pays the lab in XLM. A repeat pays nothing, and everyone can see why.</p></div>
       </div>
-      <figcaption><b>Figure 3, pipeline in flow order.</b> The highlighted box is the sponsor job. Every other box is a person or a hash, that box is the enforcement.</figcaption>
+      <figcaption><b>Figure 3, the steps in order.</b> The highlighted box is the part Soroban handles. The other boxes are people sending things in. That box is where the rule gets enforced.</figcaption>
     </figure>
     <div class="tablewrap" style="margin-top:16px">
       <table class="job-table">
-        <thead><tr><th>Step</th><th>Soroban job</th><th>Proof a judge can open</th></tr></thead>
+        <thead><tr><th>Step</th><th>What Soroban does</th><th>Proof you can open</th></tr></thead>
         <tbody>
-          <tr><td>Escrow</td><td>Holds XLM, caps release at committed samples and price</td><td>Batch 1 escrow transaction in proof ledger</td></tr>
-          <tr><td>Receipt</td><td>Only assigned lab, only committed sample, once</td><td>7 anchored receipts, wrong lab refused twice</td></tr>
-          <tr><td>Fresh result</td><td>Global duplicate registry, state written before payment</td><td>5 sealed and paid, duplicate refused same batch and cross batch</td></tr>
-          <tr><td>Refund</td><td>Unreleased remainder only, after deadline, sponsor only</td><td>1 XLM refunded, early refund and second refund refused</td></tr>
+          <tr><td>Escrow</td><td>Holds the XLM and only pays for the samples and price agreed at the start</td><td>Batch 1 escrow transaction in proof ledger</td></tr>
+          <tr><td>Receipt</td><td>Only the chosen lab, only samples on the list, only once</td><td>7 arrival records, wrong lab refused twice</td></tr>
+          <tr><td>Fresh result</td><td>Remembers every paid result and writes it down before paying</td><td>5 sealed and paid, duplicate refused same batch and cross batch</td></tr>
+          <tr><td>Refund</td><td>Only money left over, only after the deadline, only back to the sponsor</td><td>1 XLM refunded, early refund and second refund refused</td></tr>
         </tbody>
       </table>
     </div>
@@ -422,7 +422,7 @@
   <section class="chapter" aria-label="Honest limits">
     <div class="chapter-head"><span class="chapter-num">06</span><h2>Honest limit</h2></div>
     <div class="limit">
-      <p>The contract proves uniqueness, binding, order and payment. <b>It cannot prove the science is true.</b> A lab can still submit a fresh hash of a wrong result. What Labseal removes is double selling, sample swapping after commitment, and payment without a receipt trail. Scientific validity still needs review, replication and audit, off-chain. This demo runs on testnet XLM with no real value.</p>
+      <p>Labseal can show that a result is new, which sample it belongs to, the order things happened in, and that the lab was paid. <b>It cannot show the science is right.</b> A lab could still send a fresh hash of a wrong result. What Labseal stops is selling the same result twice, swapping samples after the list is set, and getting paid with no record. Checking the science still needs review, replication and audit, off-chain. This demo uses testnet XLM with no real value.</p>
     </div>
   </section>
 

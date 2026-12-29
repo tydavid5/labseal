@@ -1,10 +1,10 @@
 # Labseal
 
-A research sponsor pays a lab for samples and results, but cannot prove which sample produced which result, or stop the same result being sold twice.
+A sponsor pays a lab to test samples and send back results. But they cannot be sure which sample each result came from, and nothing stops the lab selling the same result to someone else too.
 
 Labseal seals that gap on Stellar. A sponsor escrows XLM in a Soroban contract for a committed set of sample hashes and names one assigned lab. The lab anchors a receipt hash when each sample arrives, then submits a result hash bound to that sample. The contract releases the batch price per fresh result only. A duplicate result hash, the wrong lab, an unreceived sample, an invented sample, or a second payment is refused on-chain. No patient or sample data goes on-chain, only hashes.
 
-Paid only for a fresh result.
+Pays only for a fresh result.
 
 ## Start here
 
@@ -48,7 +48,7 @@ Architecture is deliberately small: one Soroban contract, one fixed escrow asset
 
 ## Why Stellar
 
-Escrow, binding and payment need to be one atomic move. Soroban holds the XLM, checks the receipt trail and the global result registry, and pays the lab in the same transaction that seals the result. Remove Stellar and the guardrail is just a database promise from whoever runs the database.
+Escrow, binding and payment need to be one atomic move. Soroban holds the XLM, checks the receipt trail and the global result registry, and pays the lab in the same transaction that seals the result. Remove Stellar and the rule is just a promise in a database, kept by whoever runs that database.
 
 ## Run it
 
